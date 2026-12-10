@@ -1,0 +1,9 @@
+__pycache__/
+*.pdb
+*.lib
+*.log
+seen/
+tools/
+_res2*.dat*
+res2_preview.png
+patch/test_translate.exe
