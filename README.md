@@ -10,6 +10,20 @@ It translates the game itself, not an overlay on top of it:
 - the table: call buttons (Chii, Pon, Kan, Riichi, Ron, Tsumo, Pass), toggles (Auto-win, Tsumogiri, No calls, Auto-sort),
   rule labels, round indicator, yaku names, han/fu, draws and announcements
 
+## Screenshots
+
+![Table with English call buttons, toggles and rule labels](docs/table.png)
+
+| Lobby | Menu |
+|---|---|
+| ![Lobby](docs/lobby.png) | ![Menu](docs/menu.png) |
+
+| Settings | Sound settings |
+|---|---|
+| ![Settings](docs/settings_other.png) | ![Sound settings](docs/settings_sound.png) |
+
+![Exhaustive draw screen](docs/draw.png)
+
 ## Requirements
 
 - Windows with the Tenhou Windows client installed (it lives in `%LOCALAPPDATA%\C-EGG\tenhou\130`).
